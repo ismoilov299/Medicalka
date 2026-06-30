@@ -27,3 +27,6 @@ celerybeat.pid
 .idea/
 .vscode/
 .DS_Store
+
+# Tooling
+.serena/
