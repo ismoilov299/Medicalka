@@ -226,6 +226,7 @@ All settings come from environment variables (see `.env.example`). Key ones:
 | `SECRET_KEY`                      | —                               | JWT signing key                  |
 | `ACCESS_TOKEN_EXPIRE_MINUTES`     | `60`                            | Access token lifetime            |
 | `POSTGRES_*`                      | docker defaults                 | Database connection              |
+| `DATABASE_URL` (optional)         | _(unset)_                       | Full DB URL; overrides `POSTGRES_*` |
 | `REDIS_URL`                       | `redis://redis:6379/0`          | Celery broker & rate limiter     |
 | `EMAIL_VERIFICATION_TTL_HOURS`    | `24`                            | Verification token lifetime      |
 | `UNVERIFIED_USER_TTL_HOURS`       | `24`                            | Cleanup threshold                |
